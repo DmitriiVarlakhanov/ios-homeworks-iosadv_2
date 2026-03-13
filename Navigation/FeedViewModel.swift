@@ -23,12 +23,21 @@ class FeedViewModel {
         self.feedViewController!.navigationController?.pushViewController(audioPlayerViewController, animated: true)
     }
 
-    func toFeedModel() {
-        let feedModel = FeedModel()
-        if feedModel.check(wordToCheck: self.feedViewController!.textField.text ?? "") {
-            self.feedViewController!.checkingResultLabel.backgroundColor = .systemGreen
+    func toFeedModel(feedModel: FeedModelProtocol, wordToCheck: String) -> Bool {
+        if feedModel.check(wordToCheck: wordToCheck) {
+            if self.feedViewController == nil {
+                return true
+            } else {
+                self.feedViewController!.checkingResultLabel.backgroundColor = .systemGreen
+                return true
+            }
         } else {
-            self.feedViewController!.checkingResultLabel.backgroundColor = .systemRed
+            if self.feedViewController == nil {
+                return false
+            } else {
+                self.feedViewController!.checkingResultLabel.backgroundColor = .systemRed
+                return false
+            }
         }
     }
 }
