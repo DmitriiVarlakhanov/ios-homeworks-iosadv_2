@@ -89,7 +89,7 @@ class FeedViewController: UIViewController {
             titleColor: .white,
             backgroundColor: .systemBlue,
             closureForAction: {
-                self.feedViewModel.toFeedModel()
+                self.feedViewModel.toFeedModel(feedModel: FeedModel(), wordToCheck: self.textField.text ?? "")
             }
         )
 

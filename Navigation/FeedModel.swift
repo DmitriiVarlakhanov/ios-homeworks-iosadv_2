@@ -8,7 +8,7 @@
 import Foundation
 import UIKit
 
-class FeedModel {
+class FeedModel: FeedModelProtocol {
 
     let secretWord: String = "test"
 

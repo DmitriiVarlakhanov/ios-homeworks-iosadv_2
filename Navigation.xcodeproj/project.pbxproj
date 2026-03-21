@@ -20,6 +20,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		E452B7592F62AEC100984FAF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E42D9D722E24275C00EDB4FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E42D9D792E24275C00EDB4FA;
+			remoteInfo = Navigation;
+		};
 		E4D40FB72E85DBD40077ABF9 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = E42D9D722E24275C00EDB4FA /* Project object */;
@@ -51,6 +58,7 @@
 		C2BBF684CC77430C8F11DE2E /* Pods-StorageService.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StorageService.release.xcconfig"; path = "Target Support Files/Pods-StorageService/Pods-StorageService.release.xcconfig"; sourceTree = "<group>"; };
 		CDE59D93BD2B607966233BE0 /* Pods-Navigation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Navigation.debug.xcconfig"; path = "Target Support Files/Pods-Navigation/Pods-Navigation.debug.xcconfig"; sourceTree = "<group>"; };
 		E42D9D7A2E24275C00EDB4FA /* Navigation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Navigation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E452B7552F62AEC100984FAF /* NavigationUnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NavigationUnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E4D40FB12E85DBD40077ABF9 /* StorageService.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = StorageService.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -73,6 +81,11 @@
 			path = Navigation;
 			sourceTree = "<group>";
 		};
+		E452B7562F62AEC100984FAF /* NavigationUnitTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NavigationUnitTests;
+			sourceTree = "<group>";
+		};
 		E4D40FB22E85DBD40077ABF9 /* StorageService */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = StorageService;
@@ -93,6 +106,13 @@
 				7852CC0243224EE602603E1F /* Pods_Navigation.framework in Frameworks */,
 				E4FD7DDA2EA553CD001750D9 /* iOSIntPackage in Frameworks */,
 				E48C58BE2F085F960004E297 /* KeychainAccess in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E452B7522F62AEC100984FAF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,6 +152,7 @@
 			children = (
 				E42D9D7C2E24275C00EDB4FA /* Navigation */,
 				E4D40FB22E85DBD40077ABF9 /* StorageService */,
+				E452B7562F62AEC100984FAF /* NavigationUnitTests */,
 				E42D9D7B2E24275C00EDB4FA /* Products */,
 				AF0144D6C280149D0B2B69BF /* Pods */,
 				B6957ECD729B514854BF4529 /* Frameworks */,
@@ -143,6 +164,7 @@
 			children = (
 				E42D9D7A2E24275C00EDB4FA /* Navigation.app */,
 				E4D40FB12E85DBD40077ABF9 /* StorageService.framework */,
+				E452B7552F62AEC100984FAF /* NavigationUnitTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -184,6 +206,29 @@
 			productReference = E42D9D7A2E24275C00EDB4FA /* Navigation.app */;
 			productType = "com.apple.product-type.application";
 		};
+		E452B7542F62AEC100984FAF /* NavigationUnitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E452B75D2F62AEC100984FAF /* Build configuration list for PBXNativeTarget "NavigationUnitTests" */;
+			buildPhases = (
+				E452B7512F62AEC100984FAF /* Sources */,
+				E452B7522F62AEC100984FAF /* Frameworks */,
+				E452B7532F62AEC100984FAF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E452B75A2F62AEC100984FAF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E452B7562F62AEC100984FAF /* NavigationUnitTests */,
+			);
+			name = NavigationUnitTests;
+			packageProductDependencies = (
+			);
+			productName = NavigationUnitTests;
+			productReference = E452B7552F62AEC100984FAF /* NavigationUnitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		E4D40FB02E85DBD40077ABF9 /* StorageService */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = E4D40FBB2E85DBD40077ABF9 /* Build configuration list for PBXNativeTarget "StorageService" */;
@@ -213,11 +258,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1640;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
 					E42D9D792E24275C00EDB4FA = {
 						CreatedOnToolsVersion = 16.4;
+					};
+					E452B7542F62AEC100984FAF = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = E42D9D792E24275C00EDB4FA;
 					};
 					E4D40FB02E85DBD40077ABF9 = {
 						CreatedOnToolsVersion = 16.4;
@@ -246,12 +295,20 @@
 			targets = (
 				E42D9D792E24275C00EDB4FA /* Navigation */,
 				E4D40FB02E85DBD40077ABF9 /* StorageService */,
+				E452B7542F62AEC100984FAF /* NavigationUnitTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		E42D9D782E24275C00EDB4FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E452B7532F62AEC100984FAF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -343,6 +400,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E452B7512F62AEC100984FAF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E4D40FAD2E85DBD40077ABF9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -353,6 +417,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		E452B75A2F62AEC100984FAF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E42D9D792E24275C00EDB4FA /* Navigation */;
+			targetProxy = E452B7592F62AEC100984FAF /* PBXContainerItemProxy */;
+		};
 		E4D40FB82E85DBD40077ABF9 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = E4D40FB02E85DBD40077ABF9 /* StorageService */;
@@ -544,6 +613,60 @@
 			};
 			name = Release;
 		};
+		E452B75B2F62AEC100984FAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T45V8WA564;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.dmitriivarlakhanov.NavigationUnitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Navigation.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Navigation";
+			};
+			name = Debug;
+		};
+		E452B75C2F62AEC100984FAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T45V8WA564;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.dmitriivarlakhanov.NavigationUnitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Navigation.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Navigation";
+			};
+			name = Release;
+		};
 		E4D40FBC2E85DBD40077ABF9 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = BC48B22424CAA3B470BA4E93 /* Pods-StorageService.debug.xcconfig */;
@@ -639,6 +762,15 @@
 			buildConfigurations = (
 				E42D9D8E2E24275D00EDB4FA /* Debug */,
 				E42D9D8F2E24275D00EDB4FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E452B75D2F62AEC100984FAF /* Build configuration list for PBXNativeTarget "NavigationUnitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E452B75B2F62AEC100984FAF /* Debug */,
+				E452B75C2F62AEC100984FAF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
